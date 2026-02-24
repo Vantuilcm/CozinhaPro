@@ -1,0 +1,110 @@
+{
+  "name": "cozinha-pro-store-assets",
+  "version": "1.0.0",
+  "description": "Scripts e ferramentas para gerar assets das lojas de aplicativos",
+  "main": "index.js",
+  "scripts": {
+    "generate-icons": "node scripts/generate-icons.js",
+    "capture-ios": "node scripts/capture-screenshots.js ios iphone-14-pro-max",
+    "capture-ios-alt": "node scripts/capture-screenshots.js ios iphone-13-pro",
+    "capture-ipad": "node scripts/capture-screenshots.js ios ipad-pro-12.9",
+    "capture-android": "node scripts/capture-screenshots.js android pixel-7-pro",
+    "capture-tablet-7": "node scripts/capture-screenshots.js android tablet-7",
+    "capture-tablet-10": "node scripts/capture-screenshots.js android tablet-10",
+    "optimize-images": "node scripts/optimize-images.js",
+    "validate-assets": "node scripts/validate-assets.js",
+    "export-svg": "node scripts/export-svg-to-png.js",
+    "setup": "npm install && npm run generate-icons",
+    "build-all": "npm run generate-icons && npm run export-svg && npm run optimize-images",
+    "check-requirements": "node scripts/check-requirements.js"
+  },
+  "keywords": [
+    "app-store",
+    "google-play",
+    "assets",
+    "screenshots",
+    "icons",
+    "mobile-app",
+    "expo",
+    "react-native"
+  ],
+  "author": "Cozinha Pro Team",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.32.6",
+    "imagemin": "^8.0.1",
+    "imagemin-pngquant": "^9.0.2",
+    "imagemin-mozjpeg": "^10.0.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "inquirer": "^8.2.6",
+    "fs-extra": "^11.1.1",
+    "glob": "^10.3.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cozinha-pro/store-assets.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cozinha-pro/store-assets/issues"
+  },
+  "homepage": "https://github.com/cozinha-pro/store-assets#readme",
+  "config": {
+    "platforms": {
+      "ios": {
+        "enabled": true,
+        "devices": [
+          "iphone-14-pro-max",
+          "iphone-13-pro",
+          "ipad-pro-12.9"
+        ]
+      },
+      "android": {
+        "enabled": true,
+        "devices": [
+          "pixel-7-pro",
+          "tablet-7",
+          "tablet-10"
+        ]
+      }
+    },
+    "optimization": {
+      "png": {
+        "quality": [0.8, 0.9],
+        "speed": 1
+      },
+      "jpg": {
+        "quality": 90,
+        "progressive": true
+      }
+    },
+    "output": {
+      "icons": {
+        "ios": "icons/ios",
+        "android": "icons/android",
+        "marketing": "icons/marketing"
+      },
+      "screenshots": {
+        "ios": "screenshots/ios",
+        "android": "screenshots/android"
+      },
+      "graphics": {
+        "android": "graphics/android",
+        "marketing": "graphics/marketing"
+      }
+    }
+  },
+  "peerDependencies": {
+    "expo-cli": ">=6.0.0"
+  },
+  "optionalDependencies": {
+    "puppeteer": "^21.4.1"
+  }
+}

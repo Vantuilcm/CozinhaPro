@@ -1,0 +1,189 @@
+<svg width="1024" height="500" viewBox="0 0 1024 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="500" fill="url(#backgroundGradient)"/>
+  
+  <!-- Decorative Background Pattern -->
+  <g opacity="0.1">
+    <!-- Grid Pattern -->
+    <defs>
+      <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+      </pattern>
+    </defs>
+    <rect width="1024" height="500" fill="url(#grid)"/>
+  </g>
+  
+  <!-- Left Side - App Icon and Branding -->
+  <g transform="translate(80, 100)">
+    <!-- App Icon Circle -->
+    <circle cx="150" cy="150" r="120" fill="url(#iconGradient)" stroke="#FFFFFF" stroke-width="4"/>
+    
+    <!-- Chef Hat in Icon -->
+    <g transform="translate(80, 80)">
+      <!-- Hat Base -->
+      <ellipse cx="70" cy="130" rx="60" ry="15" fill="#FFFFFF" opacity="0.95"/>
+      
+      <!-- Hat Main Body -->
+      <path d="M20 130 Q20 70 70 70 Q120 70 120 130 L110 130 Q110 80 70 80 Q30 80 30 130 Z" fill="#FFFFFF" opacity="0.95"/>
+      
+      <!-- Hat Pleats -->
+      <path d="M45 85 Q45 70 50 70 Q55 70 55 85" fill="none" stroke="#E0E0E0" stroke-width="2" opacity="0.7"/>
+      <path d="M65 75 Q65 60 70 60 Q75 60 75 75" fill="none" stroke="#E0E0E0" stroke-width="2" opacity="0.7"/>
+      <path d="M85 85 Q85 70 90 70 Q95 70 95 85" fill="none" stroke="#E0E0E0" stroke-width="2" opacity="0.7"/>
+    </g>
+    
+    <!-- App Name -->
+    <text x="150" y="320" text-anchor="middle" font-family="SF Pro Display, Roboto, sans-serif" font-size="36" font-weight="bold" fill="#FFFFFF">
+      COZINHA PRO
+    </text>
+  </g>
+  
+  <!-- Center - Main Content -->
+  <g transform="translate(400, 50)">
+    <!-- Main Headline -->
+    <text x="0" y="60" font-family="SF Pro Display, Roboto, sans-serif" font-size="48" font-weight="bold" fill="#FFFFFF">
+      Gestão Completa
+    </text>
+    <text x="0" y="110" font-family="SF Pro Display, Roboto, sans-serif" font-size="48" font-weight="bold" fill="#FFFFFF">
+      para Confeitarias
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="0" y="160" font-family="SF Pro Display, Roboto, sans-serif" font-size="24" font-weight="400" fill="#FFFFFF" opacity="0.9">
+      Controle de estoque, vendas, clientes e relatórios
+    </text>
+    <text x="0" y="190" font-family="SF Pro Display, Roboto, sans-serif" font-size="24" font-weight="400" fill="#FFFFFF" opacity="0.9">
+      tudo em um só lugar.
+    </text>
+    
+    <!-- Feature Highlights -->
+    <g transform="translate(0, 240)">
+      <!-- Feature 1 -->
+      <g>
+        <circle cx="12" cy="12" r="8" fill="#03DAC6"/>
+        <path d="M8 12 L11 15 L16 9" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="35" y="18" font-family="SF Pro Display, Roboto, sans-serif" font-size="18" font-weight="500" fill="#FFFFFF">
+          Controle de Estoque Inteligente
+        </text>
+      </g>
+      
+      <!-- Feature 2 -->
+      <g transform="translate(0, 40)">
+        <circle cx="12" cy="12" r="8" fill="#03DAC6"/>
+        <path d="M8 12 L11 15 L16 9" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="35" y="18" font-family="SF Pro Display, Roboto, sans-serif" font-size="18" font-weight="500" fill="#FFFFFF">
+          Relatórios e Analytics Avançados
+        </text>
+      </g>
+      
+      <!-- Feature 3 -->
+      <g transform="translate(0, 80)">
+        <circle cx="12" cy="12" r="8" fill="#03DAC6"/>
+        <path d="M8 12 L11 15 L16 9" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="35" y="18" font-family="SF Pro Display, Roboto, sans-serif" font-size="18" font-weight="500" fill="#FFFFFF">
+          CRM Integrado para Fidelização
+        </text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Right Side - Phone Mockup -->
+  <g transform="translate(750, 80)">
+    <!-- Phone Frame -->
+    <rect x="0" y="0" width="180" height="340" rx="25" ry="25" fill="#2C2C2C" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="10" y="30" width="160" height="280" rx="15" ry="15" fill="#000000"/>
+    
+    <!-- Screen Content -->
+    <g transform="translate(20, 40)">
+      <!-- Status Bar -->
+      <rect x="0" y="0" width="140" height="20" fill="#1A1A1A"/>
+      <text x="5" y="15" font-family="SF Pro Display, Roboto, sans-serif" font-size="10" fill="#FFFFFF">9:41</text>
+      <circle cx="125" cy="10" r="3" fill="#4CAF50"/>
+      <rect x="130" y="7" width="8" height="6" fill="#FFFFFF" rx="1"/>
+      
+      <!-- App Header -->
+      <rect x="0" y="25" width="140" height="40" fill="#6200EE"/>
+      <text x="70" y="45" text-anchor="middle" font-family="SF Pro Display, Roboto, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF">
+        Dashboard
+      </text>
+      
+      <!-- Content Cards -->
+      <rect x="5" y="75" width="130" height="30" fill="#FFFFFF" rx="5"/>
+      <text x="10" y="90" font-family="SF Pro Display, Roboto, sans-serif" font-size="8" fill="#666666">Vendas Hoje</text>
+      <text x="10" y="100" font-family="SF Pro Display, Roboto, sans-serif" font-size="12" font-weight="bold" fill="#6200EE">R$ 1.247,50</text>
+      
+      <rect x="5" y="115" width="130" height="30" fill="#FFFFFF" rx="5"/>
+      <text x="10" y="130" font-family="SF Pro Display, Roboto, sans-serif" font-size="8" fill="#666666">Pedidos</text>
+      <text x="10" y="140" font-family="SF Pro Display, Roboto, sans-serif" font-size="12" font-weight="bold" fill="#6200EE">23</text>
+      
+      <rect x="5" y="155" width="130" height="30" fill="#FFFFFF" rx="5"/>
+      <text x="10" y="170" font-family="SF Pro Display, Roboto, sans-serif" font-size="8" fill="#666666">Estoque Baixo</text>
+      <text x="10" y="180" font-family="SF Pro Display, Roboto, sans-serif" font-size="12" font-weight="bold" fill="#FF9800">3 itens</text>
+      
+      <!-- Chart Representation -->
+      <rect x="5" y="195" width="130" height="60" fill="#FFFFFF" rx="5"/>
+      <text x="70" y="210" text-anchor="middle" font-family="SF Pro Display, Roboto, sans-serif" font-size="8" fill="#666666">Vendas da Semana</text>
+      
+      <!-- Simple Bar Chart -->
+      <g transform="translate(15, 220)">
+        <rect x="0" y="20" width="8" height="15" fill="#6200EE"/>
+        <rect x="12" y="10" width="8" height="25" fill="#6200EE"/>
+        <rect x="24" y="15" width="8" height="20" fill="#6200EE"/>
+        <rect x="36" y="5" width="8" height="30" fill="#6200EE"/>
+        <rect x="48" y="12" width="8" height="23" fill="#6200EE"/>
+        <rect x="60" y="8" width="8" height="27" fill="#6200EE"/>
+        <rect x="72" y="18" width="8" height="17" fill="#6200EE"/>
+      </g>
+    </g>
+    
+    <!-- Phone Reflection -->
+    <rect x="10" y="30" width="160" height="140" rx="15" ry="15" fill="url(#phoneReflection)" opacity="0.3"/>
+  </g>
+  
+  <!-- Decorative Elements -->
+  <g opacity="0.2">
+    <!-- Floating Icons -->
+    <g transform="translate(100, 400)">
+      <circle cx="0" cy="0" r="15" fill="#FFFFFF"/>
+      <path d="M-8 -3 L-3 2 L8 -8" stroke="#6200EE" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g>
+    
+    <g transform="translate(300, 420)">
+      <circle cx="0" cy="0" r="12" fill="#FFFFFF"/>
+      <rect x="-6" y="-6" width="12" height="12" fill="#6200EE" rx="2"/>
+    </g>
+    
+    <g transform="translate(950, 450)">
+      <circle cx="0" cy="0" r="10" fill="#FFFFFF"/>
+      <circle cx="0" cy="0" r="5" fill="#6200EE"/>
+    </g>
+  </g>
+  
+  <!-- Gradients and Effects -->
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="backgroundGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6200EE;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#3700B3;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#6200EE;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7C4DFF;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Icon Gradient -->
+    <radialGradient id="iconGradient" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#7C4DFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3700B3;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- Phone Reflection -->
+    <linearGradient id="phoneReflection" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
+    </linearGradient>
+    
+    <!-- Shadow Filter -->
+    <filter id="dropShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+</svg>

@@ -1,0 +1,88 @@
+{
+  "expo": {
+    "name": "Cozinha Pro - Controle Inteligente",
+    "slug": "cozinha-pro-controle-inteligente",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "sdkVersion": "53.0.0",
+    "scheme": "cozinhapro",
+    "privacy": "public",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "description": "Aplicativo completo para gestão de confeitarias e pequenos negócios de alimentos. Controle estoque, vendas, clientes, produção e muito mais.",
+    "keywords": [
+      "confeitaria",
+      "gestão",
+      "estoque",
+      "vendas",
+      "produção",
+      "negócios"
+    ],
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cozinhapro.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Este app usa a câmera para escanear códigos de barras de produtos.",
+        "NSPhotoLibraryUsageDescription": "Este app acessa a galeria para anexar fotos de produtos.",
+        "NSMicrophoneUsageDescription": "Este app pode usar o microfone para gravação de notas de voz."
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.cozinhapro.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "VIBRATE"
+      ],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cozinhapro.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "name": "Cozinha Pro",
+      "shortName": "CozinhaPro",
+      "lang": "pt-BR",
+      "scope": "/",
+      "themeColor": "#ffffff",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/your-project-id"
+    },
+    "runtimeVersion": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    },
+    "plugins": [
+      "expo-notifications"
+    ]
+  }
+}

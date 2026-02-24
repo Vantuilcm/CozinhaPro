@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#FF6B6B" />
+  <meta name="description" content="Cozinha Pro - Sistema de controle inteligente para cozinhas profissionais" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <link rel="shortcut icon" href="%PUBLIC_URL%/favicon.png" />
+  <link rel="apple-touch-icon" href="%PUBLIC_URL%/icon.png" />
+  <title>Cozinha Pro - Controle Inteligente</title>
+  <style>
+    html, body, #root {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    
+    #root {
+      background-color: #F7F7F7;
+      position: relative;
+    }
+    
+    /* Estilos para tela de carregamento */
+    .loading-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      width: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+      background-color: #F7F7F7;
+      transition: opacity 0.3s ease-in-out;
+    }
+    
+    .loading-spinner {
+      width: 50px;
+      height: 50px;
+      border: 5px solid rgba(255, 107, 107, 0.3);
+      border-radius: 50%;
+      border-top-color: #FF6B6B;
+      animation: spin 1s ease-in-out infinite;
+    }
+    
+    .loading-text {
+      margin-top: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #333;
+      font-size: 16px;
+    }
+    
+    .error-container {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      width: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1001;
+      background-color: #F7F7F7;
+      padding: 20px;
+      text-align: center;
+    }
+    
+    .error-icon {
+      font-size: 48px;
+      color: #FF6B6B;
+      margin-bottom: 20px;
+    }
+    
+    .error-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 24px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+    
+    .error-message {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 20px;
+      max-width: 80%;
+    }
+    
+    .retry-button {
+      background-color: #FF6B6B;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+    
+    .retry-button:hover {
+      background-color: #FF5252;
+    }
+    
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    
+    @media (prefers-color-scheme: dark) {
+      #root {
+        background-color: #121212;
+      }
+      
+      .loading-container {
+        background-color: #121212;
+      }
+      
+      .loading-text {
+        color: #E0E0E0;
+      }
+      
+      .error-container {
+        background-color: #121212;
+      }
+      
+      .error-title {
+        color: #E0E0E0;
+      }
+      
+      .error-message {
+        color: #BBBBBB;
+      }
+    }
+  </style>
+</head>
+<body>
+  <noscript>
+    <div style="text-align: center; padding: 20px;">
+      <h2>JavaScript Desativado</h2>
+      <p>Você precisa habilitar JavaScript para executar este aplicativo.</p>
+    </div>
+  </noscript>
+  
+  <div id="root">
+    <div class="loading-container" id="loading-screen">
+      <div class="loading-spinner"></div>
+      <p class="loading-text">Carregando Cozinha Pro...</p>
+    </div>
+    
+    <div class="error-container" id="error-screen">
+      <div class="error-icon">⚠️</div>
+      <h2 class="error-title">Ops! Algo deu errado</h2>
+      <p class="error-message" id="error-message">Ocorreu um problema ao carregar a aplicação. Por favor, tente novamente.</p>
+      <button class="retry-button" id="retry-button">Tentar Novamente</button>
+    </div>
+  </div>
+  
+  <script>
+    // Monitorar tempo de carregamento
+    const startTime = Date.now();
+    const MAX_LOAD_TIME = 30000; // 30 segundos
+    
+    // Detectar erros de carregamento
+    window.addEventListener('error', function(event) {
+      console.error('Erro detectado:', event.error);
+      showErrorScreen('Ocorreu um erro ao carregar a aplicação: ' + (event.error?.message || 'Erro desconhecido'));
+    });
+    
+    // Detectar erros não tratados em promises
+    window.addEventListener('unhandledrejection', function(event) {
+      console.error('Promise rejeitada não tratada:', event.reason);
+      showErrorScreen('Erro assíncrono não tratado: ' + (event.reason?.message || 'Erro desconhecido'));
+    });
+    
+    // Verificar se a aplicação carregou dentro do tempo esperado
+    const loadingTimeout = setTimeout(function() {
+      if (document.getElementById('loading-screen').style.display !== 'none') {
+        showErrorScreen('A aplicação está demorando muito para carregar. Verifique sua conexão com a internet.');
+      }
+    }, MAX_LOAD_TIME);
+    
+    // Função para mostrar a tela de erro
+    function showErrorScreen(message) {
+      const loadingScreen = document.getElementById('loading-screen');
+      const errorScreen = document.getElementById('error-screen');
+      const errorMessage = document.getElementById('error-message');
+      
+      if (errorMessage) {
+        errorMessage.textContent = message || 'Ocorreu um problema ao carregar a aplicação. Por favor, tente novamente.';
+      }
+      
+      if (loadingScreen) {
+        loadingScreen.style.display = 'none';
+      }
+      
+      if (errorScreen) {
+        errorScreen.style.display = 'flex';
+      }
+      
+      clearTimeout(loadingTimeout);
+    }
+    
+    // Configurar botão de tentar novamente
+    document.getElementById('retry-button').addEventListener('click', function() {
+      window.location.reload();
+    });
+    
+    // Função para esconder a tela de carregamento quando o app estiver pronto
+    window.hideLoadingScreen = function() {
+      const loadingScreen = document.getElementById('loading-screen');
+      if (loadingScreen) {
+        loadingScreen.style.opacity = '0';
+        setTimeout(function() {
+          loadingScreen.style.display = 'none';
+        }, 300);
+      }
+      clearTimeout(loadingTimeout);
+      console.log('Aplicação carregada em ' + (Date.now() - startTime) + 'ms');
+    };
+  </script>
+  
+  <!-- A aplicação será carregada pelo webpack -->
+  <script src="/bundle.js"></script>
+</body>
+</html>

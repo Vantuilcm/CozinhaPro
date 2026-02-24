@@ -1,0 +1,367 @@
+<!-- BENEFÍCIOS SECTION - PÁGINA INICIAL -->
+<section class="benefits-section py-20">
+  <div class="container">
+    <div class="section-header">
+      <h2>Por que escolher o Cozinha Pro?</h2>
+      <p>Descubra como nossa solução pode revolucionar seu negócio gastronômico</p>
+    </div>
+    
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <div class="benefit-content">
+          <h3>Aumente o Lucro em até 40%</h3>
+          <p>Precificação inteligente e controle de custos automatizado que maximiza sua margem de lucro</p>
+          <div class="benefit-features">
+            <div class="feature-item">
+              <i class="fas fa-check"></i>
+              <span>Cálculo automático de custos</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check"></i>
+              <span>Precificação baseada em IA</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check"></i>
+              <span>Análise de margem em tempo real</span>
+            </div>
+          </div>
+        </div>
+        <div class="benefit-highlight">
+          <span class="highlight-text">IA Precificação</span>
+        </div>
+      </div>
+      
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-clock"></i>
+        </div>
+        <div class="benefit-content">
+          <h3>Economize 15h por semana</h3>
+          <p>Automação completa de processos administrativos libera tempo para focar no que importa</p>
+          <div class="benefit-features">
+            <div class="feature-item">
+              <i class="fas fa-check"></i>
+              <span>Controle automático de estoque</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check"></i>
+              <span>Relatórios gerados automaticamente</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check"></i>
+              <span>Alertas inteligentes</span>
+            </div>
+          </div>
+        </div>
+        <div class="benefit-highlight">
+          <span class="highlight-text">Automação Total</span>
+        </div>
+      </div>
+      
+      <div class="benefit-card">
+        <div class="benefit-icon">
+          <i class="fas fa-brain"></i>
+        </div>
+        <div class="benefit-content">
+          <h3>Decisões Baseadas em Dados</h3>
+          <p>Analytics avançado com previsões e insights que orientam decisões estratégicas</p>
+          <div class="benefit-features">
+            <div class="feature-item">
+              <i class="fas fa-check"></i>
+              <span>Dashboard inteligente</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check"></i>
+              <span>Previsões de demanda</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check"></i>
+              <span>Insights personalizados</span>
+            </div>
+          </div>
+        </div>
+        <div class="benefit-highlight">
+          <span class="highlight-text">IA Avançada</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="benefits-stats">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="stat-info">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Restaurantes Ativos</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-star"></i>
+          </div>
+          <div class="stat-info">
+            <span class="stat-number">4.9</span>
+            <span class="stat-label">Avaliação Média</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-chart-bar"></i>
+          </div>
+          <div class="stat-info">
+            <span class="stat-number">R$ 2M+</span>
+            <span class="stat-label">Economia Gerada</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="stat-info">
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Suporte Disponível</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+/* BENEFITS SECTION STYLES */
+.benefits-section {
+  background: var(--white);
+  position: relative;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  margin-bottom: 60px;
+}
+
+@media (min-width: 1024px) {
+  .benefits-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.benefit-card {
+  background: var(--white);
+  border-radius: var(--radius-2xl);
+  padding: 32px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--gray-200);
+  position: relative;
+  transition: all var(--transition-normal);
+  overflow: hidden;
+}
+
+.benefit-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--gradient);
+}
+
+.benefit-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.benefit-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-xl);
+  background: var(--gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.benefit-content h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.benefit-content p {
+  color: var(--gray-600);
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.benefit-features {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: var(--gray-600);
+}
+
+.feature-item i {
+  color: var(--primary-green);
+  font-size: 0.75rem;
+}
+
+.benefit-highlight {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: var(--gradient);
+  color: var(--white);
+  padding: 6px 12px;
+  border-radius: var(--radius-lg);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* BENEFITS STATS */
+.benefits-stats {
+  background: linear-gradient(135deg, var(--gray-100) 0%, var(--white) 100%);
+  border-radius: var(--radius-2xl);
+  padding: 40px;
+  border: 1px solid var(--gray-200);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+}
+
+@media (max-width: 767px) {
+  .stat-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: var(--gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  margin-top: 2px;
+}
+
+/* Animations */
+@keyframes countUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.benefit-card {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.benefit-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.benefit-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.benefit-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.stat-number {
+  animation: countUp 0.8s ease-out;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .benefits-section {
+    padding: 60px 0;
+  }
+  
+  .benefit-card {
+    padding: 24px;
+  }
+  
+  .benefit-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 1.25rem;
+  }
+  
+  .benefit-content h3 {
+    font-size: 1.25rem;
+  }
+  
+  .benefits-stats {
+    padding: 24px;
+  }
+  
+  .stat-number {
+    font-size: 1.5rem;
+  }
+}
+</style>

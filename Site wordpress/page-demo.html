@@ -1,0 +1,2990 @@
+<!-- PÁGINA DE DEMO COMPLETA -->
+<div class="demo-page">
+  <!-- Hero Section -->
+  <section class="demo-hero py-20">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Demonstração do Cozinha Pro</h1>
+          <p class="hero-subtitle">Veja como o Cozinha Pro pode revolucionar a gestão do seu restaurante</p>
+          
+          <div class="demo-benefits">
+            <div class="benefit-item">
+              <i class="fas fa-play-circle"></i>
+              <span>Demo interativa em tempo real</span>
+            </div>
+            <div class="benefit-item">
+              <i class="fas fa-clock"></i>
+              <span>Apenas 15 minutos</span>
+            </div>
+            <div class="benefit-item">
+              <i class="fas fa-user-tie"></i>
+              <span>Consultor especializado</span>
+            </div>
+          </div>
+          
+          <div class="demo-actions">
+            <button class="btn-primary large" onclick="openDemoModal()">
+              <i class="fas fa-video"></i>
+              Agendar Demo Gratuita
+            </button>
+            <button class="btn-secondary large" onclick="startInteractiveDemo()">
+              <i class="fas fa-mouse-pointer"></i>
+              Demo Interativa
+            </button>
+          </div>
+          
+          <div class="demo-stats">
+            <div class="stat">
+              <span class="stat-number">5.000+</span>
+              <span class="stat-label">Demos realizadas</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">98%</span>
+              <span class="stat-label">Taxa de satisfação</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">15min</span>
+              <span class="stat-label">Duração média</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-visual">
+          <div class="demo-preview">
+            <div class="preview-screen">
+              <div class="screen-header">
+                <div class="screen-controls">
+                  <span class="control red"></span>
+                  <span class="control yellow"></span>
+                  <span class="control green"></span>
+                </div>
+                <div class="screen-title">Cozinha Pro - Dashboard</div>
+              </div>
+              <div class="screen-content">
+                <div class="dashboard-preview">
+                  <div class="preview-sidebar">
+                    <div class="sidebar-item active">
+                      <i class="fas fa-chart-line"></i>
+                      <span>Dashboard</span>
+                    </div>
+                    <div class="sidebar-item">
+                      <i class="fas fa-utensils"></i>
+                      <span>Cardápio</span>
+                    </div>
+                    <div class="sidebar-item">
+                      <i class="fas fa-boxes"></i>
+                      <span>Estoque</span>
+                    </div>
+                    <div class="sidebar-item">
+                      <i class="fas fa-receipt"></i>
+                      <span>Pedidos</span>
+                    </div>
+                  </div>
+                  <div class="preview-main">
+                    <div class="preview-cards">
+                      <div class="preview-card">
+                        <div class="card-value">R$ 12.450</div>
+                        <div class="card-label">Vendas Hoje</div>
+                        <div class="card-trend positive">+12%</div>
+                      </div>
+                      <div class="preview-card">
+                        <div class="card-value">89</div>
+                        <div class="card-label">Pedidos</div>
+                        <div class="card-trend positive">+8%</div>
+                      </div>
+                      <div class="preview-card">
+                        <div class="card-value">R$ 140</div>
+                        <div class="card-label">Ticket Médio</div>
+                        <div class="card-trend positive">+5%</div>
+                      </div>
+                    </div>
+                    <div class="preview-chart">
+                      <div class="chart-header">Vendas por Hora</div>
+                      <div class="chart-bars">
+                        <div class="chart-bar" style="height: 40%"></div>
+                        <div class="chart-bar" style="height: 70%"></div>
+                        <div class="chart-bar" style="height: 55%"></div>
+                        <div class="chart-bar" style="height: 90%"></div>
+                        <div class="chart-bar" style="height: 65%"></div>
+                        <div class="chart-bar" style="height: 80%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Demo Types Section -->
+  <section class="demo-types py-20">
+    <div class="container">
+      <div class="section-header">
+        <h2>Escolha o Tipo de Demonstração</h2>
+        <p>Oferecemos diferentes formatos para atender suas necessidades</p>
+      </div>
+      
+      <div class="demo-options">
+        <div class="demo-option featured">
+          <div class="option-badge">Mais Popular</div>
+          <div class="option-icon">
+            <i class="fas fa-video"></i>
+          </div>
+          <h3>Demo Personalizada</h3>
+          <p>Demonstração ao vivo com consultor especializado, focada nas necessidades específicas do seu restaurante</p>
+          
+          <ul class="option-features">
+            <li><i class="fas fa-check"></i> Consultor dedicado</li>
+            <li><i class="fas fa-check"></i> Personalizada para seu negócio</li>
+            <li><i class="fas fa-check"></i> Perguntas e respostas em tempo real</li>
+            <li><i class="fas fa-check"></i> Análise de ROI personalizada</li>
+            <li><i class="fas fa-check"></i> Proposta comercial na hora</li>
+          </ul>
+          
+          <div class="option-duration">
+            <i class="fas fa-clock"></i>
+            <span>30-45 minutos</span>
+          </div>
+          
+          <button class="btn-primary" onclick="openDemoModal('personalizada')">
+            Agendar Demo Personalizada
+          </button>
+        </div>
+        
+        <div class="demo-option">
+          <div class="option-icon">
+            <i class="fas fa-mouse-pointer"></i>
+          </div>
+          <h3>Demo Interativa</h3>
+          <p>Explore o sistema por conta própria com dados de exemplo e funcionalidades completas</p>
+          
+          <ul class="option-features">
+            <li><i class="fas fa-check"></i> Acesso imediato</li>
+            <li><i class="fas fa-check"></i> Explore no seu ritmo</li>
+            <li><i class="fas fa-check"></i> Dados de exemplo realistas</li>
+            <li><i class="fas fa-check"></i> Todas as funcionalidades</li>
+            <li><i class="fas fa-check"></i> Disponível 24/7</li>
+          </ul>
+          
+          <div class="option-duration">
+            <i class="fas fa-clock"></i>
+            <span>Tempo livre</span>
+          </div>
+          
+          <button class="btn-secondary" onclick="startInteractiveDemo()">
+            Começar Demo Interativa
+          </button>
+        </div>
+        
+        <div class="demo-option">
+          <div class="option-icon">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3>Demo em Grupo</h3>
+          <p>Sessão de demonstração para toda sua equipe, ideal para decisões em conjunto</p>
+          
+          <ul class="option-features">
+            <li><i class="fas fa-check"></i> Para toda a equipe</li>
+            <li><i class="fas fa-check"></i> Foco em colaboração</li>
+            <li><i class="fas fa-check"></i> Treinamento incluído</li>
+            <li><i class="fas fa-check"></i> Materiais de apoio</li>
+            <li><i class="fas fa-check"></i> Suporte pós-demo</li>
+          </ul>
+          
+          <div class="option-duration">
+            <i class="fas fa-clock"></i>
+            <span>60 minutos</span>
+          </div>
+          
+          <button class="btn-secondary" onclick="openDemoModal('grupo')">
+            Agendar Demo em Grupo
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Interactive Demo Preview -->
+  <section class="interactive-preview py-20">
+    <div class="container">
+      <div class="section-header">
+        <h2>Experimente Agora</h2>
+        <p>Clique nos elementos abaixo para ver o Cozinha Pro em ação</p>
+      </div>
+      
+      <div class="interactive-demo">
+        <div class="demo-interface">
+          <div class="interface-sidebar">
+            <div class="sidebar-header">
+              <div class="logo">Cozinha Pro</div>
+              <div class="user-info">
+                <div class="user-avatar"></div>
+                <div class="user-name">João Silva</div>
+              </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+              <div class="nav-item active" data-section="dashboard">
+                <i class="fas fa-chart-line"></i>
+                <span>Dashboard</span>
+                <div class="nav-indicator"></div>
+              </div>
+              <div class="nav-item" data-section="menu">
+                <i class="fas fa-utensils"></i>
+                <span>Cardápio</span>
+              </div>
+              <div class="nav-item" data-section="orders">
+                <i class="fas fa-receipt"></i>
+                <span>Pedidos</span>
+                <div class="nav-badge">3</div>
+              </div>
+              <div class="nav-item" data-section="inventory">
+                <i class="fas fa-boxes"></i>
+                <span>Estoque</span>
+              </div>
+              <div class="nav-item" data-section="reports">
+                <i class="fas fa-chart-bar"></i>
+                <span>Relatórios</span>
+              </div>
+            </nav>
+          </div>
+          
+          <div class="interface-main">
+            <!-- Dashboard Section -->
+            <div class="demo-section active" id="dashboard">
+              <div class="section-header">
+                <h3>Dashboard</h3>
+                <div class="date-selector">
+                  <i class="fas fa-calendar"></i>
+                  <span>Hoje, 15 Nov 2024</span>
+                </div>
+              </div>
+              
+              <div class="metrics-grid">
+                <div class="metric-card clickable" onclick="animateCard(this)">
+                  <div class="metric-icon">
+                    <i class="fas fa-dollar-sign"></i>
+                  </div>
+                  <div class="metric-content">
+                    <div class="metric-value">R$ 8.450,00</div>
+                    <div class="metric-label">Vendas Hoje</div>
+                    <div class="metric-change positive">
+                      <i class="fas fa-arrow-up"></i>
+                      +12% vs ontem
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="metric-card clickable" onclick="animateCard(this)">
+                  <div class="metric-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                  </div>
+                  <div class="metric-content">
+                    <div class="metric-value">156</div>
+                    <div class="metric-label">Pedidos</div>
+                    <div class="metric-change positive">
+                      <i class="fas fa-arrow-up"></i>
+                      +8% vs ontem
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="metric-card clickable" onclick="animateCard(this)">
+                  <div class="metric-icon">
+                    <i class="fas fa-receipt"></i>
+                  </div>
+                  <div class="metric-content">
+                    <div class="metric-value">R$ 54,17</div>
+                    <div class="metric-label">Ticket Médio</div>
+                    <div class="metric-change positive">
+                      <i class="fas fa-arrow-up"></i>
+                      +3% vs ontem
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="metric-card clickable" onclick="animateCard(this)">
+                  <div class="metric-icon">
+                    <i class="fas fa-clock"></i>
+                  </div>
+                  <div class="metric-content">
+                    <div class="metric-value">18min</div>
+                    <div class="metric-label">Tempo Médio</div>
+                    <div class="metric-change negative">
+                      <i class="fas fa-arrow-down"></i>
+                      -2min vs ontem
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="charts-grid">
+                <div class="chart-container">
+                  <div class="chart-header">
+                    <h4>Vendas por Hora</h4>
+                    <div class="chart-controls">
+                      <button class="chart-btn active">Hoje</button>
+                      <button class="chart-btn">Ontem</button>
+                      <button class="chart-btn">Semana</button>
+                    </div>
+                  </div>
+                  <div class="chart-content">
+                    <div class="sales-chart">
+                      <div class="chart-bar" style="height: 30%" data-value="R$ 450"></div>
+                      <div class="chart-bar" style="height: 45%" data-value="R$ 680"></div>
+                      <div class="chart-bar" style="height: 60%" data-value="R$ 920"></div>
+                      <div class="chart-bar" style="height: 80%" data-value="R$ 1.200"></div>
+                      <div class="chart-bar" style="height: 90%" data-value="R$ 1.350"></div>
+                      <div class="chart-bar" style="height: 75%" data-value="R$ 1.100"></div>
+                      <div class="chart-bar" style="height: 85%" data-value="R$ 1.280"></div>
+                      <div class="chart-bar" style="height: 70%" data-value="R$ 1.020"></div>
+                    </div>
+                    <div class="chart-labels">
+                      <span>9h</span>
+                      <span>11h</span>
+                      <span>13h</span>
+                      <span>15h</span>
+                      <span>17h</span>
+                      <span>19h</span>
+                      <span>21h</span>
+                      <span>23h</span>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="chart-container">
+                  <div class="chart-header">
+                    <h4>Pratos Mais Vendidos</h4>
+                  </div>
+                  <div class="top-items">
+                    <div class="item-row">
+                      <div class="item-info">
+                        <div class="item-name">Hambúrguer Artesanal</div>
+                        <div class="item-sales">23 vendas</div>
+                      </div>
+                      <div class="item-bar">
+                        <div class="bar-fill" style="width: 90%"></div>
+                      </div>
+                    </div>
+                    <div class="item-row">
+                      <div class="item-info">
+                        <div class="item-name">Pizza Margherita</div>
+                        <div class="item-sales">18 vendas</div>
+                      </div>
+                      <div class="item-bar">
+                        <div class="bar-fill" style="width: 70%"></div>
+                      </div>
+                    </div>
+                    <div class="item-row">
+                      <div class="item-info">
+                        <div class="item-name">Lasanha Bolonhesa</div>
+                        <div class="item-sales">15 vendas</div>
+                      </div>
+                      <div class="item-bar">
+                        <div class="bar-fill" style="width: 60%"></div>
+                      </div>
+                    </div>
+                    <div class="item-row">
+                      <div class="item-info">
+                        <div class="item-name">Salada Caesar</div>
+                        <div class="item-sales">12 vendas</div>
+                      </div>
+                      <div class="item-bar">
+                        <div class="bar-fill" style="width: 45%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Menu Section -->
+            <div class="demo-section" id="menu">
+              <div class="section-header">
+                <h3>Gestão de Cardápio</h3>
+                <button class="btn-primary small">
+                  <i class="fas fa-plus"></i>
+                  Adicionar Prato
+                </button>
+              </div>
+              
+              <div class="menu-filters">
+                <div class="filter-tabs">
+                  <button class="filter-tab active">Todos</button>
+                  <button class="filter-tab">Pratos Principais</button>
+                  <button class="filter-tab">Bebidas</button>
+                  <button class="filter-tab">Sobremesas</button>
+                </div>
+                <div class="search-box">
+                  <i class="fas fa-search"></i>
+                  <input type="text" placeholder="Buscar pratos...">
+                </div>
+              </div>
+              
+              <div class="menu-grid">
+                <div class="menu-item-card">
+                  <div class="item-image">
+                    <div class="image-placeholder"></div>
+                    <div class="item-status available">Disponível</div>
+                  </div>
+                  <div class="item-details">
+                    <h4>Hambúrguer Artesanal</h4>
+                    <p class="item-description">Pão brioche, carne 180g, queijo cheddar, alface, tomate</p>
+                    <div class="item-price">R$ 28,90</div>
+                    <div class="item-actions">
+                      <button class="action-btn edit">
+                        <i class="fas fa-edit"></i>
+                      </button>
+                      <button class="action-btn duplicate">
+                        <i class="fas fa-copy"></i>
+                      </button>
+                      <button class="action-btn delete">
+                        <i class="fas fa-trash"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="menu-item-card">
+                  <div class="item-image">
+                    <div class="image-placeholder"></div>
+                    <div class="item-status unavailable">Indisponível</div>
+                  </div>
+                  <div class="item-details">
+                    <h4>Pizza Margherita</h4>
+                    <p class="item-description">Molho de tomate, mussarela, manjericão fresco</p>
+                    <div class="item-price">R$ 35,00</div>
+                    <div class="item-actions">
+                      <button class="action-btn edit">
+                        <i class="fas fa-edit"></i>
+                      </button>
+                      <button class="action-btn duplicate">
+                        <i class="fas fa-copy"></i>
+                      </button>
+                      <button class="action-btn delete">
+                        <i class="fas fa-trash"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="menu-item-card">
+                  <div class="item-image">
+                    <div class="image-placeholder"></div>
+                    <div class="item-status available">Disponível</div>
+                  </div>
+                  <div class="item-details">
+                    <h4>Lasanha Bolonhesa</h4>
+                    <p class="item-description">Massa fresca, molho bolonhesa, queijos especiais</p>
+                    <div class="item-price">R$ 32,50</div>
+                    <div class="item-actions">
+                      <button class="action-btn edit">
+                        <i class="fas fa-edit"></i>
+                      </button>
+                      <button class="action-btn duplicate">
+                        <i class="fas fa-copy"></i>
+                      </button>
+                      <button class="action-btn delete">
+                        <i class="fas fa-trash"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Orders Section -->
+            <div class="demo-section" id="orders">
+              <div class="section-header">
+                <h3>Pedidos em Tempo Real</h3>
+                <div class="order-filters">
+                  <button class="filter-btn active">Todos</button>
+                  <button class="filter-btn">Novos <span class="badge">3</span></button>
+                  <button class="filter-btn">Preparando</button>
+                  <button class="filter-btn">Prontos</button>
+                </div>
+              </div>
+              
+              <div class="orders-board">
+                <div class="order-column">
+                  <div class="column-header">
+                    <h4>Novos Pedidos</h4>
+                    <span class="count">3</span>
+                  </div>
+                  
+                  <div class="order-card urgent">
+                    <div class="order-header">
+                      <span class="order-number">#1234</span>
+                      <span class="order-time">12:45</span>
+                      <span class="order-source delivery">iFood</span>
+                    </div>
+                    <div class="order-items">
+                      <div class="order-item">2x Hambúrguer Artesanal</div>
+                      <div class="order-item">1x Batata Frita</div>
+                      <div class="order-item">2x Coca-Cola</div>
+                    </div>
+                    <div class="order-footer">
+                      <div class="order-total">R$ 67,80</div>
+                      <button class="btn-accept">Aceitar</button>
+                    </div>
+                  </div>
+                  
+                  <div class="order-card">
+                    <div class="order-header">
+                      <span class="order-number">#1235</span>
+                      <span class="order-time">12:50</span>
+                      <span class="order-source local">Balcão</span>
+                    </div>
+                    <div class="order-items">
+                      <div class="order-item">1x Pizza Margherita</div>
+                    </div>
+                    <div class="order-footer">
+                      <div class="order-total">R$ 35,00</div>
+                      <button class="btn-accept">Aceitar</button>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="order-column">
+                  <div class="column-header">
+                    <h4>Preparando</h4>
+                    <span class="count">2</span>
+                  </div>
+                  
+                  <div class="order-card">
+                    <div class="order-header">
+                      <span class="order-number">#1230</span>
+                      <span class="order-time">12:30</span>
+                      <span class="order-source delivery">Uber Eats</span>
+                    </div>
+                    <div class="order-items">
+                      <div class="order-item">1x Lasanha Bolonhesa</div>
+                      <div class="order-item">1x Salada Caesar</div>
+                    </div>
+                    <div class="order-footer">
+                      <div class="order-total">R$ 45,50</div>
+                      <div class="prep-time">⏱️ 8min</div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="order-column">
+                  <div class="column-header">
+                    <h4>Prontos</h4>
+                    <span class="count">1</span>
+                  </div>
+                  
+                  <div class="order-card ready">
+                    <div class="order-header">
+                      <span class="order-number">#1228</span>
+                      <span class="order-time">12:15</span>
+                      <span class="order-source local">Balcão</span>
+                    </div>
+                    <div class="order-items">
+                      <div class="order-item">2x Hambúrguer Artesanal</div>
+                    </div>
+                    <div class="order-footer">
+                      <div class="order-total">R$ 57,80</div>
+                      <button class="btn-deliver">Entregar</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="demo-instructions">
+          <div class="instruction-card">
+            <div class="instruction-icon">
+              <i class="fas fa-mouse-pointer"></i>
+            </div>
+            <div class="instruction-text">
+              <h4>Clique nos elementos</h4>
+              <p>Explore as funcionalidades clicando nos cards e botões</p>
+            </div>
+          </div>
+          
+          <div class="instruction-card">
+            <div class="instruction-icon">
+              <i class="fas fa-bars"></i>
+            </div>
+            <div class="instruction-text">
+              <h4>Navegue pelo menu</h4>
+              <p>Use o menu lateral para alternar entre as seções</p>
+            </div>
+          </div>
+          
+          <div class="instruction-card">
+            <div class="instruction-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="instruction-text">
+              <h4>Veja os dados</h4>
+              <p>Todos os dados são atualizados em tempo real</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Demo Benefits -->
+  <section class="demo-benefits-section py-20">
+    <div class="container">
+      <div class="section-header">
+        <h2>Por que Fazer uma Demo?</h2>
+        <p>Descubra como o Cozinha Pro pode transformar seu restaurante</p>
+      </div>
+      
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-eye"></i>
+          </div>
+          <h3>Veja na Prática</h3>
+          <p>Entenda como cada funcionalidade funciona no dia a dia do seu restaurante com exemplos reais e casos de uso específicos.</p>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-calculator"></i>
+          </div>
+          <h3>Calcule o ROI</h3>
+          <p>Descubra quanto você pode economizar e ganhar com o Cozinha Pro através de uma análise personalizada do seu negócio.</p>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-questions"></i>
+          </div>
+          <h3>Tire Dúvidas</h3>
+          <p>Faça todas as perguntas que quiser para nossos especialistas e receba respostas detalhadas sobre implementação.</p>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-cogs"></i>
+          </div>
+          <h3>Personalização</h3>
+          <p>Veja como o sistema pode ser adaptado para as necessidades específicas do seu tipo de restaurante.</p>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h3>Proposta Personalizada</h3>
+          <p>Receba uma proposta comercial customizada com condições especiais baseadas no seu perfil de negócio.</p>
+        </div>
+        
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>Treinamento Incluído</h3>
+          <p>Saiba como nossa equipe vai treinar você e sua equipe para usar o sistema com máxima eficiência.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Testimonials -->
+  <section class="demo-testimonials py-20">
+    <div class="container">
+      <div class="section-header">
+        <h2>O que Nossos Clientes Dizem</h2>
+        <p>Depoimentos de quem já fez a demo e transformou seu negócio</p>
+      </div>
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <div class="quote-icon">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p>"A demo me convenceu completamente. Em 30 minutos vi como o Cozinha Pro resolveria todos os problemas de gestão do meu restaurante. Implementamos no mesmo mês!"</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar"></div>
+            <div class="author-info">
+              <div class="author-name">Carlos Mendes</div>
+              <div class="author-business">Pizzaria Bella Vista</div>
+              <div class="author-location">São Paulo, SP</div>
+            </div>
+          </div>
+          <div class="testimonial-rating">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <div class="quote-icon">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p>"O consultor foi muito atencioso e mostrou exatamente como o sistema funcionaria no meu tipo de negócio. A demo interativa me ajudou a entender melhor."</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar"></div>
+            <div class="author-info">
+              <div class="author-name">Ana Paula Silva</div>
+              <div class="author-business">Restaurante Tempero Caseiro</div>
+              <div class="author-location">Rio de Janeiro, RJ</div>
+            </div>
+          </div>
+          <div class="testimonial-rating">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <div class="quote-icon">
+              <i class="fas fa-quote-left"></i>
+            </div>
+            <p>"Fiz a demo em grupo com toda minha equipe. Todos ficaram impressionados com a facilidade de uso. A implementação foi muito mais rápida por isso."</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar"></div>
+            <div class="author-info">
+              <div class="author-name">Roberto Santos</div>
+              <div class="author-business">Hamburgueria Gourmet</div>
+              <div class="author-location">Belo Horizonte, MG</div>
+            </div>
+          </div>
+          <div class="testimonial-rating">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="demo-cta py-20">
+    <div class="container">
+      <div class="cta-content">
+        <div class="cta-text">
+          <h2>Pronto para Transformar seu Restaurante?</h2>
+          <p>Agende sua demonstração gratuita agora e veja como o Cozinha Pro pode revolucionar seu negócio</p>
+          
+          <div class="cta-benefits">
+            <div class="cta-benefit">
+              <i class="fas fa-check"></i>
+              <span>Demo gratuita e sem compromisso</span>
+            </div>
+            <div class="cta-benefit">
+              <i class="fas fa-check"></i>
+              <span>Consultor especializado</span>
+            </div>
+            <div class="cta-benefit">
+              <i class="fas fa-check"></i>
+              <span>Proposta personalizada</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="cta-actions">
+          <button class="btn-primary large" onclick="openDemoModal()">
+            <i class="fas fa-video"></i>
+            Agendar Demo Gratuita
+          </button>
+          
+          <button class="btn-secondary large" onclick="startInteractiveDemo()">
+            <i class="fas fa-mouse-pointer"></i>
+            Demo Interativa
+          </button>
+          
+          <div class="contact-info">
+            <p>Ou entre em contato diretamente:</p>
+            <div class="contact-details">
+              <a href="tel:+551121106009" class="contact-link">
+                <i class="fas fa-phone"></i>
+                (11) 2110-6009
+              </a>
+              <a href="mailto:contato@cozinhapro.cozinhaconectasolucoes.com.br" class="contact-link">
+                <i class="fas fa-envelope"></i>
+                contato@cozinhapro.cozinhaconectasolucoes.com.br
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Demo Modal -->
+<div id="demoModal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h3>Agendar Demonstração</h3>
+      <button class="modal-close" onclick="closeDemoModal()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    
+    <div class="modal-body">
+      <form id="demoForm" class="demo-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nome">Nome Completo *</label>
+            <input type="text" id="nome" name="nome" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="telefone">Telefone *</label>
+            <input type="tel" id="telefone" name="telefone" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="restaurante">Nome do Restaurante *</label>
+            <input type="text" id="restaurante" name="restaurante" required>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="tipoRestaurante">Tipo de Restaurante</label>
+          <select id="tipoRestaurante" name="tipoRestaurante">
+            <option value="">Selecione...</option>
+            <option value="pizzaria">Pizzaria</option>
+            <option value="hamburgueria">Hamburgueria</option>
+            <option value="restaurante">Restaurante</option>
+            <option value="lanchonete">Lanchonete</option>
+            <option value="delivery">Delivery</option>
+            <option value="outro">Outro</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <label for="tipoDemo">Tipo de Demonstração</label>
+          <select id="tipoDemo" name="tipoDemo">
+            <option value="personalizada">Demo Personalizada (30-45min)</option>
+            <option value="grupo">Demo em Grupo (60min)</option>
+          </select>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dataPreferida">Data Preferida</label>
+            <input type="date" id="dataPreferida" name="dataPreferida">
+          </div>
+          
+          <div class="form-group">
+            <label for="horarioPreferido">Horário Preferido</label>
+            <select id="horarioPreferido" name="horarioPreferido">
+              <option value="">Selecione...</option>
+              <option value="09:00">09:00</option>
+              <option value="10:00">10:00</option>
+              <option value="11:00">11:00</option>
+              <option value="14:00">14:00</option>
+              <option value="15:00">15:00</option>
+              <option value="16:00">16:00</option>
+              <option value="17:00">17:00</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="observacoes">Observações</label>
+          <textarea id="observacoes" name="observacoes" rows="3" placeholder="Conte-nos mais sobre seu restaurante e suas necessidades..."></textarea>
+        </div>
+        
+        <div class="form-actions">
+          <button type="button" class="btn-secondary" onclick="closeDemoModal()">Cancelar</button>
+          <button type="submit" class="btn-primary">
+            <i class="fas fa-calendar-check"></i>
+            Agendar Demo
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<style>
+/* Demo Page Styles */
+.demo-page {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  color: #1a1a1a;
+}
+
+/* Hero Section */
+.demo-hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 4px;
+  min-height: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.chart-bar:hover::after {
+  content: attr(data-value);
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1a1a1a;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.chart-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+
+.top-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.item-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 0.25rem;
+}
+
+.item-sales {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.item-bar {
+  width: 100px;
+  height: 8px;
+  background: #f3f4f6;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+/* Menu Section */
+.menu-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filter-tab {
+  padding: 0.5rem 1rem;
+  background: #f3f4f6;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-tab.active,
+.filter-tab:hover {
+  background: #667eea;
+  color: white;
+}
+
+.search-box {
+  position: relative;
+  width: 250px;
+}
+
+.search-box i {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 0.5rem 0.75rem 0.5rem 2.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.menu-item-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.menu-item-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.item-image {
+  position: relative;
+  height: 150px;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  font-size: 2rem;
+}
+
+.item-status {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.item-status.available {
+  background: #10b981;
+  color: white;
+}
+
+.item-status.unavailable {
+  background: #ef4444;
+  color: white;
+}
+
+.item-details {
+  padding: 1rem;
+}
+
+.item-details h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.item-description {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.item-price {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.item-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.action-btn {
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.action-btn.edit {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.action-btn.edit:hover {
+  background: #667eea;
+  color: white;
+}
+
+.action-btn.duplicate {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.action-btn.duplicate:hover {
+  background: #10b981;
+  color: white;
+}
+
+.action-btn.delete {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+.action-btn.delete:hover {
+  background: #ef4444;
+  color: white;
+}
+
+/* Orders Section */
+.order-filters {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filter-btn {
+  padding: 0.5rem 1rem;
+  background: #f3f4f6;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+.badge {
+  background: #ef4444;
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.125rem 0.375rem;
+  border-radius: 10px;
+}
+
+.orders-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.order-column {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 1rem;
+  min-height: 400px;
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.column-header h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.count {
+  background: #667eea;
+  color: white;
+  font-size: 0.8rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.order-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateX(2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.order-card.urgent {
+  border-left-color: #ef4444;
+  animation: pulse 2s infinite;
+}
+
+.order-card.ready {
+  border-left-color: #10b981;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.order-number {
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.order-time {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.order-source {
+  font-size: 0.7rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.order-source.delivery {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.order-source.local {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.order-items {
+  margin-bottom: 0.75rem;
+}
+
+.order-item {
+  font-size: 0.9rem;
+  color: #374151;
+  margin-bottom: 0.25rem;
+}
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-total {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.prep-time {
+  font-size: 0.8rem;
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.btn-accept,
+.btn-deliver {
+  padding: 0.375rem 0.75rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-accept {
+  background: #10b981;
+  color: white;
+}
+
+.btn-accept:hover {
+  background: #059669;
+}
+
+.btn-deliver {
+  background: #667eea;
+  color: white;
+}
+
+.btn-deliver:hover {
+  background: #5b21b6;
+}
+
+/* Demo Instructions */
+.demo-instructions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.instruction-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.instruction-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  margin: 0 auto 1rem;
+}
+
+.instruction-text h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.instruction-text p {
+  font-size: 0.9rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* Demo Benefits Section */
+.demo-benefits-section {
+  background: #f8fafc;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.benefit-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.benefit-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  margin: 0 auto 1.5rem;
+}
+
+.benefit-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+}
+
+.benefit-card p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* Demo Testimonials */
+.demo-testimonials {
+  background: white;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.testimonial-card {
+  background: #f8fafc;
+  border-radius: 16px;
+  padding: 2rem;
+  position: relative;
+}
+
+.testimonial-content {
+  margin-bottom: 1.5rem;
+}
+
+.quote-icon {
+  color: #667eea;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.testimonial-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #374151;
+  font-style: italic;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.author-avatar {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+}
+
+.author-name {
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 0.25rem;
+}
+
+.author-business {
+  font-size: 0.9rem;
+  color: #667eea;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.author-location {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.testimonial-rating {
+  display: flex;
+  justify-content: center;
+}
+
+.stars {
+  display: flex;
+  gap: 0.25rem;
+  color: #fbbf24;
+}
+
+/* Demo CTA */
+.demo-cta {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.demo-cta::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="%23ffffff" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>') repeat;
+}
+
+.cta-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.cta-text h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.cta-text p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.cta-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.cta-benefit {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+}
+
+.cta-benefit i {
+  color: #4ade80;
+  font-size: 1.1rem;
+}
+
+.cta-actions {
+  text-align: center;
+}
+
+.cta-actions .btn-primary,
+.cta-actions .btn-secondary {
+  margin-bottom: 1.5rem;
+  display: block;
+  width: 100%;
+}
+
+.contact-info {
+  text-align: center;
+}
+
+.contact-info p {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  opacity: 0.8;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+  color: #4ade80;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+.modal.active {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 2rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.modal-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.modal-close {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: #f3f4f6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.modal-close:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.modal-body {
+  padding: 2rem;
+}
+
+.demo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.75rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+/* Button Styles */
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+  background: white;
+  color: #667eea;
+  border: 2px solid #667eea;
+}
+
+.btn-secondary:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.btn-primary.large,
+.btn-secondary.large {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+}
+
+.btn-primary.small,
+.btn-secondary.small {
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+}
+
+/* Utility Classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.section-header p {
+  font-size: 1.1rem;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.py-20 {
+  padding: 5rem 0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .hero-content,
+  .cta-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  
+  .demo-options {
+    grid-template-columns: 1fr;
+  }
+  
+  .demo-option.featured {
+    transform: none;
+  }
+  
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .orders-board {
+    grid-template-columns: 1fr;
+  }
+  
+  .interface-sidebar {
+    width: 250px;
+  }
+  
+  .interface-main {
+    margin-left: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 2.5rem;
+  }
+  
+  .cta-text h2 {
+    font-size: 2rem;
+  }
+  
+  .section-header h2 {
+    font-size: 2rem;
+  }
+  
+  .demo-actions {
+    flex-direction: column;
+  }
+  
+  .demo-stats {
+    justify-content: center;
+  }
+  
+  .menu-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .search-box {
+    width: 100%;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .demo-interface {
+    height: auto;
+  }
+  
+  .interface-sidebar {
+    width: 100%;
+    height: auto;
+    float: none;
+  }
+  
+  .interface-main {
+    margin-left: 0;
+    height: auto;
+  }
+  
+  .demo-instructions {
+    grid-template-columns: 1fr;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .contact-details {
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+  
+  .py-20 {
+    padding: 3rem 0;
+  }
+  
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  
+  .cta-text h2 {
+    font-size: 1.75rem;
+  }
+  
+  .section-header h2 {
+    font-size: 1.75rem;
+  }
+  
+  .modal-content {
+    width: 95%;
+    margin: 1rem;
+  }
+  
+  .modal-header,
+  .modal-body {
+    padding: 1.5rem;
+  }
+  
+  .preview-screen {
+    width: 100%;
+    height: 250px;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Animation Classes */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.slide-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUp 0.6s ease forwards;
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scale-in {
+  opacity: 0;
+  transform: scale(0.9);
+  animation: scaleIn 0.6s ease forwards;
+}
+
+@keyframes scaleIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+</style>
+
+<script>
+// Demo Page JavaScript
+document.addEventListener('DOMContentLoaded', function() {
+  // Initialize demo interface
+  initializeDemoInterface();
+  
+  // Initialize animations
+  initializeAnimations();
+  
+  // Initialize form handling
+  initializeFormHandling();
+  
+  // Set minimum date for demo scheduling
+  setMinimumDate();
+  
+  // Initialize phone formatting
+  initializePhoneFormatting();
+});
+
+// Demo Interface Functions
+function initializeDemoInterface() {
+  const navItems = document.querySelectorAll('.nav-item');
+  const demoSections = document.querySelectorAll('.demo-section');
+  
+  navItems.forEach(item => {
+    item.addEventListener('click', function() {
+      const sectionId = this.getAttribute('data-section');
+      
+      // Update active nav item
+      navItems.forEach(nav => nav.classList.remove('active'));
+      this.classList.add('active');
+      
+      // Update active section
+      demoSections.forEach(section => section.classList.remove('active'));
+      const targetSection = document.getElementById(sectionId);
+      if (targetSection) {
+        targetSection.classList.add('active');
+      }
+    });
+  });
+}
+
+// Animation Functions
+function initializeAnimations() {
+  // Intersection Observer for scroll animations
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+  
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('fade-in');
+      }
+    });
+  }, observerOptions);
+  
+  // Observe elements for animation
+  const animatedElements = document.querySelectorAll('.demo-option, .benefit-card, .testimonial-card, .metric-card');
+  animatedElements.forEach(el => observer.observe(el));
+}
+
+// Card Animation
+function animateCard(card) {
+  card.style.transform = 'scale(0.95)';
+  setTimeout(() => {
+    card.style.transform = 'scale(1)';
+  }, 150);
+}
+
+// Modal Functions
+function openDemoModal(type = 'personalizada') {
+  const modal = document.getElementById('demoModal');
+  const tipoDemo = document.getElementById('tipoDemo');
+  
+  if (type === 'grupo') {
+    tipoDemo.value = 'grupo';
+  } else {
+    tipoDemo.value = 'personalizada';
+  }
+  
+  modal.classList.add('active');
+  document.body.style.overflow = 'hidden';
+  
+  // Track event
+  trackEvent('demo_modal_opened', { type: type });
+}
+
+function closeDemoModal() {
+  const modal = document.getElementById('demoModal');
+  modal.classList.remove('active');
+  document.body.style.overflow = 'auto';
+}
+
+// Interactive Demo
+function startInteractiveDemo() {
+  // Scroll to interactive demo section
+  const interactiveSection = document.querySelector('.interactive-preview');
+  if (interactiveSection) {
+    interactiveSection.scrollIntoView({ 
+      behavior: 'smooth',
+      block: 'start'
+    });
+  }
+  
+  // Highlight the demo interface
+  const demoInterface = document.querySelector('.demo-interface');
+  if (demoInterface) {
+    demoInterface.style.boxShadow = '0 0 0 4px rgba(102, 126, 234, 0.3)';
+    setTimeout(() => {
+      demoInterface.style.boxShadow = '0 20px 60px rgba(0, 0, 0, 0.1)';
+    }, 2000);
+  }
+  
+  // Track event
+  trackEvent('interactive_demo_started');
+}
+
+// Form Handling
+function initializeFormHandling() {
+  const demoForm = document.getElementById('demoForm');
+  if (demoForm) {
+    demoForm.addEventListener('submit', handleDemoFormSubmit);
+  }
+}
+
+function handleDemoFormSubmit(e) {
+  e.preventDefault();
+  
+  const formData = new FormData(e.target);
+  const data = Object.fromEntries(formData.entries());
+  
+  // Validate required fields
+  const requiredFields = ['nome', 'email', 'telefone', 'restaurante'];
+  const missingFields = requiredFields.filter(field => !data[field]);
+  
+  if (missingFields.length > 0) {
+    alert('Por favor, preencha todos os campos obrigatórios.');
+    return;
+  }
+  
+  // Validate email
+  if (!isValidEmail(data.email)) {
+    alert('Por favor, insira um e-mail válido.');
+    return;
+  }
+  
+  // Show loading state
+  const submitBtn = e.target.querySelector('button[type="submit"]');
+  const originalText = submitBtn.innerHTML;
+  submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Agendando...';
+  submitBtn.disabled = true;
+  
+  // Simulate form submission
+  setTimeout(() => {
+    // Show success message
+    showSuccessMessage();
+    
+    // Track conversion
+    trackEvent('demo_scheduled', data);
+    
+    // Reset form and close modal
+    e.target.reset();
+    closeDemoModal();
+    
+    // Reset button
+    submitBtn.innerHTML = originalText;
+    submitBtn.disabled = false;
+  }, 2000);
+}
+
+function showSuccessMessage() {
+  const message = document.createElement('div');
+  message.className = 'success-message';
+  message.innerHTML = `
+    <div class="success-content">
+      <i class="fas fa-check-circle"></i>
+      <h3>Demo Agendada com Sucesso!</h3>
+      <p>Entraremos em contato em breve para confirmar o horário.</p>
+    </div>
+  `;
+  
+  // Add styles
+  message.style.cssText = `
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    z-index: 1001;
+    text-align: center;
+    animation: modalSlideIn 0.3s ease;
+  `;
+  
+  document.body.appendChild(message);
+  
+  // Remove after 3 seconds
+  setTimeout(() => {
+    message.remove();
+  }, 3000);
+}
+
+// Utility Functions
+function isValidEmail(email) {
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  return emailRegex.test(email);
+}
+
+function setMinimumDate() {
+  const dateInput = document.getElementById('dataPreferida');
+  if (dateInput) {
+    const today = new Date();
+    const tomorrow = new Date(today);
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    
+    const minDate = tomorrow.toISOString().split('T')[0];
+    dateInput.setAttribute('min', minDate);
+  }
+}
+
+function initializePhoneFormatting() {
+  const phoneInput = document.getElementById('telefone');
+  if (phoneInput) {
+    phoneInput.addEventListener('input', function(e) {
+      let value = e.target.value.replace(/\D/g, '');
+      
+      if (value.length <= 11) {
+        if (value.length <= 2) {
+          value = value.replace(/(\d{0,2})/, '($1');
+        } else if (value.length <= 7) {
+          value = value.replace(/(\d{2})(\d{0,5})/, '($1) $2');
+        } else {
+          value = value.replace(/(\d{2})(\d{5})(\d{0,4})/, '($1) $2-$3');
+        }
+      }
+      
+      e.target.value = value;
+    });
+  }
+}
+
+// Analytics and Tracking
+function trackEvent(eventName, data = {}) {
+  // Google Analytics
+  if (typeof gtag !== 'undefined') {
+    gtag('event', eventName, {
+      event_category: 'Demo Page',
+      event_label: data.type || 'general',
+      value: 1
+    });
+  }
+  
+  // Facebook Pixel
+  if (typeof fbq !== 'undefined') {
+    fbq('track', 'Lead', {
+      content_name: eventName,
+      content_category: 'Demo'
+    });
+  }
+  
+  // Console log for debugging
+  console.log('Event tracked:', eventName, data);
+}
+
+// Close modal when clicking outside
+document.addEventListener('click', function(e) {
+  const modal = document.getElementById('demoModal');
+  if (e.target === modal) {
+    closeDemoModal();
+  }
+});
+
+// Close modal with Escape key
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    closeDemoModal();
+  }
+});
+
+// Smooth scrolling for internal links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+
+// Page view tracking
+if (typeof gtag !== 'undefined') {
+  gtag('config', 'GA_MEASUREMENT_ID', {
+    page_title: 'Demo - Cozinha Pro',
+    page_location: window.location.href
+  });
+}
+
+if (typeof fbq !== 'undefined') {
+  fbq('track', 'PageView');
+}
+</script>;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.demo-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="%23ffffff" stroke-width="0.5" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>') repeat;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-text h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.demo-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.1rem;
+}
+
+.benefit-item i {
+  color: #4ade80;
+  font-size: 1.2rem;
+}
+
+.demo-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.demo-stats {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-number {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #4ade80;
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Demo Preview */
+.demo-preview {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.preview-screen {
+  width: 500px;
+  height: 350px;
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.screen-header {
+  background: #2d2d2d;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.screen-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.control {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.control.red { background: #ff5f57; }
+.control.yellow { background: #ffbd2e; }
+.control.green { background: #28ca42; }
+
+.screen-title {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.screen-content {
+  height: calc(100% - 60px);
+  background: #f8fafc;
+}
+
+.dashboard-preview {
+  display: flex;
+  height: 100%;
+}
+
+.preview-sidebar {
+  width: 200px;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  padding: 1rem 0;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  color: #6b7280;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sidebar-item:hover,
+.sidebar-item.active {
+  background: #f3f4f6;
+  color: #667eea;
+}
+
+.sidebar-item i {
+  font-size: 1rem;
+}
+
+.preview-main {
+  flex: 1;
+  padding: 1rem;
+}
+
+.preview-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.preview-card {
+  background: white;
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.card-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 0.25rem;
+}
+
+.card-label {
+  font-size: 0.7rem;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.card-trend {
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.card-trend.positive {
+  color: #10b981;
+}
+
+.preview-chart {
+  background: white;
+  border-radius: 8px;
+  padding: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.chart-header {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 0.5rem;
+}
+
+.chart-bars {
+  display: flex;
+  align-items: end;
+  gap: 0.25rem;
+  height: 60px;
+}
+
+.chart-bar {
+  flex: 1;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 2px 2px 0 0;
+  min-height: 8px;
+}
+
+/* Demo Types Section */
+.demo-types {
+  background: #f8fafc;
+}
+
+.demo-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.demo-option {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.demo-option:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.demo-option.featured {
+  border: 2px solid #667eea;
+  transform: scale(1.05);
+}
+
+.option-badge {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #667eea;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.option-icon {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  margin: 0 auto 1.5rem;
+}
+
+.demo-option h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #1a1a1a;
+}
+
+.demo-option p {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.option-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+  text-align: left;
+}
+
+.option-features li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.option-features i {
+  color: #10b981;
+  font-size: 0.8rem;
+}
+
+.option-duration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+/* Interactive Demo */
+.interactive-preview {
+  background: white;
+}
+
+.interactive-demo {
+  margin-top: 3rem;
+}
+
+.demo-interface {
+  background: #f8fafc;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.interface-sidebar {
+  width: 280px;
+  background: #1a1a1a;
+  color: white;
+  float: left;
+  height: 600px;
+}
+
+.sidebar-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  background: #667eea;
+  border-radius: 50%;
+}
+
+.user-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.sidebar-nav {
+  padding: 1rem 0;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1.5rem;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: #2d2d2d;
+  color: white;
+}
+
+.nav-item.active .nav-indicator {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #667eea;
+}
+
+.nav-badge {
+  background: #ef4444;
+  color: white;
+  font-size: 0.7rem;
+  padding: 0.125rem 0.375rem;
+  border-radius: 10px;
+  margin-left: auto;
+}
+
+.interface-main {
+  margin-left: 280px;
+  height: 600px;
+  overflow-y: auto;
+  padding: 2rem;
+}
+
+.demo-section {
+  display: none;
+}
+
+.demo-section.active {
+  display: block;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.section-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.date-selector {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.metric-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.metric-card.clickable:active {
+  transform: scale(0.98);
+}
+
+.metric-icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.25rem;
+}
+
+.metric-content {
+  flex: 1;
+}
+
+.metric-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 0.25rem;
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.metric-change {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.metric-change.positive {
+  color: #10b981;
+}
+
+.metric-change.negative {
+  color: #ef4444;
+}
+
+/* Charts */
+.charts-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.chart-container {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.chart-header h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.chart-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chart-btn {
+  padding: 0.375rem 0.75rem;
+  background: #f3f4f6;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.chart-btn.active,
+.chart-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+.sales-chart {
+  display: flex;
+  align-items: end;
+  gap: 0.5rem;
+  height: 120px;
+  margin-bottom: 0.5rem;
+}
+
+.chart-bar {
+  flex: 1;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%)

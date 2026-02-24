@@ -1,0 +1,389 @@
+<!-- HERO SECTION - PÁGINA INICIAL -->
+<section class="hero-section">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          Cozinha Pro - <span class="gradient-text">Controle Inteligente</span>
+        </h1>
+        <p class="hero-subtitle">
+          Transforme sua cozinha em um negócio lucrativo
+        </p>
+        <p class="hero-description">
+          Sistema completo de gestão para restaurantes, padarias e food service com IA integrada
+        </p>
+        <div class="hero-buttons">
+          <a href="#demo" class="btn btn-primary btn-large">
+            <i class="fas fa-download"></i>
+            Baixar Grátis
+          </a>
+          <a href="#demo" class="btn btn-secondary btn-large">
+            <i class="fas fa-play"></i>
+            Ver Demo
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">500+</span>
+            <span class="stat-label">Restaurantes</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">40%</span>
+            <span class="stat-label">Aumento Lucro</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">15h</span>
+            <span class="stat-label">Economia/Semana</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="app-mockup">
+          <div class="mockup-screen">
+            <div class="mockup-header">
+              <div class="mockup-dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+              <div class="mockup-title">Cozinha Pro Dashboard</div>
+            </div>
+            <div class="mockup-content">
+              <div class="dashboard-preview">
+                <div class="dashboard-card">
+                  <div class="card-icon">
+                    <i class="fas fa-chart-line"></i>
+                  </div>
+                  <div class="card-info">
+                    <span class="card-label">Vendas Hoje</span>
+                    <span class="card-value">R$ 2.450</span>
+                  </div>
+                </div>
+                <div class="dashboard-card">
+                  <div class="card-icon">
+                    <i class="fas fa-box"></i>
+                  </div>
+                  <div class="card-info">
+                    <span class="card-label">Estoque</span>
+                    <span class="card-value">95% OK</span>
+                  </div>
+                </div>
+                <div class="dashboard-card">
+                  <div class="card-icon">
+                    <i class="fas fa-calculator"></i>
+                  </div>
+                  <div class="card-info">
+                    <span class="card-label">Margem</span>
+                    <span class="card-value">38%</span>
+                  </div>
+                </div>
+              </div>
+              <div class="chart-preview">
+                <div class="chart-bar" style="height: 60%;"></div>
+                <div class="chart-bar" style="height: 80%;"></div>
+                <div class="chart-bar" style="height: 45%;"></div>
+                <div class="chart-bar" style="height: 90%;"></div>
+                <div class="chart-bar" style="height: 70%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+/* HERO SECTION STYLES */
+.hero-section {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  padding: 80px 0 60px;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="%23000" opacity="0.02"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>') repeat;
+  pointer-events: none;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 1024px) {
+  .hero-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+}
+
+.hero-text {
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .hero-text {
+    text-align: left;
+  }
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  color: var(--dark);
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--gray-800);
+  margin-bottom: 16px;
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  color: var(--gray-600);
+  margin-bottom: 32px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 1024px) {
+  .hero-description {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+@media (min-width: 640px) {
+  .hero-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-buttons {
+    justify-content: flex-start;
+  }
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-green);
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: var(--gray-600);
+  margin-top: 4px;
+}
+
+/* APP MOCKUP */
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app-mockup {
+  position: relative;
+  max-width: 400px;
+  width: 100%;
+  transform: perspective(1000px) rotateY(-5deg) rotateX(5deg);
+  transition: transform 0.3s ease;
+}
+
+.app-mockup:hover {
+  transform: perspective(1000px) rotateY(-2deg) rotateX(2deg);
+}
+
+.mockup-screen {
+  background: var(--white);
+  border-radius: 20px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  border: 8px solid #2d3748;
+}
+
+.mockup-header {
+  background: #2d3748;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mockup-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ff5f57;
+}
+
+.dot:nth-child(2) {
+  background: #ffbd2e;
+}
+
+.dot:nth-child(3) {
+  background: #28ca42;
+}
+
+.mockup-title {
+  color: var(--white);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.mockup-content {
+  padding: 24px;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+}
+
+.dashboard-preview {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.dashboard-card {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--gray-200);
+}
+
+.card-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 1rem;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-label {
+  font-size: 0.75rem;
+  color: var(--gray-600);
+  margin-bottom: 2px;
+}
+
+.card-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.chart-preview {
+  display: flex;
+  align-items: end;
+  gap: 8px;
+  height: 60px;
+  padding: 0 8px;
+}
+
+.chart-bar {
+  flex: 1;
+  background: var(--gradient);
+  border-radius: 4px 4px 0 0;
+  min-height: 20px;
+  animation: chartGrow 1s ease-out;
+}
+
+@keyframes chartGrow {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--height, 50%);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .hero-section {
+    padding: 60px 0 40px;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+  
+  .stat-number {
+    font-size: 1.5rem;
+  }
+  
+  .app-mockup {
+    max-width: 300px;
+    transform: none;
+  }
+  
+  .app-mockup:hover {
+    transform: none;
+  }
+}
+</style>

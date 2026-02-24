@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inteligência Artificial e Algoritmos - Cozinha Pro</title>
+    <link rel="stylesheet" href="global-styles.css">
+    <style>
+        /* Reset e configurações base */
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        
+        .ia-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .ia-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .ia-hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            padding: 4rem 0;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid #667eea;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .feature-card h3 {
+            color: #333;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .feature-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            word-wrap: break-word;
+        }
+        
+        .feature-card ul {
+            padding-left: 1.2rem;
+            margin: 0;
+        }
+        
+        .feature-card li {
+            margin-bottom: 0.5rem;
+            word-wrap: break-word;
+        }
+        
+        .tech-specs {
+            background: #f8f9fa;
+            padding: 3rem 0;
+        }
+        
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .tech-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #28a745;
+        }
+        
+        .chatbot-showcase {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .chatbot-demo {
+            max-width: 600px;
+            margin: 2rem auto;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+        }
+        
+        .chat-message {
+            background: rgba(255,255,255,0.2);
+            padding: 1rem;
+            border-radius: 15px;
+            margin: 1rem 0;
+            text-align: left;
+        }
+        
+        .algorithms-section {
+            padding: 4rem 0;
+        }
+        
+        .algorithms-section .container {
+            padding: 0 1rem;
+        }
+        
+        .algorithm-card {
+            background: white;
+            border: 1px solid #e9ecef;
+            border-radius: 10px;
+            padding: 2rem;
+            margin: 1rem 0;
+            transition: all 0.3s ease;
+        }
+        
+        .algorithm-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.1);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+            padding: 0 1rem;
+        }
+        
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border-radius: 15px;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            display: block;
+        }
+        
+        .cta-section {
+            background: #343a40;
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            color: white;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+        
+        /* Container base */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        /* Media Queries para Mobile */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 0.5rem;
+            }
+            
+            .ia-hero {
+                padding: 40px 0;
+            }
+            
+            .ia-hero h1 {
+                font-size: 2rem;
+                line-height: 1.2;
+                margin-bottom: 0.5rem;
+            }
+            
+            .ia-hero p {
+                font-size: 1rem;
+                padding: 0 1rem;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+                padding: 2rem 0;
+            }
+            
+            .feature-card {
+                padding: 1rem;
+                margin: 0 0.5rem;
+            }
+            
+            .feature-icon {
+                font-size: 2rem;
+            }
+            
+            .feature-card h3 {
+                font-size: 1.2rem;
+            }
+            
+            .tech-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            
+            .tech-item {
+                padding: 1rem;
+                margin: 0 0.5rem;
+            }
+            
+            .chatbot-showcase {
+                padding: 2rem 0;
+            }
+            
+            .chatbot-demo {
+                margin: 1rem 0.5rem;
+                padding: 1rem;
+                border-radius: 15px;
+            }
+            
+            .chat-message {
+                padding: 0.8rem;
+                margin: 0.8rem 0;
+                font-size: 0.9rem;
+                border-radius: 10px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1rem;
+                margin: 2rem 0;
+                padding: 0 0.5rem;
+            }
+            
+            .stat-card {
+                padding: 1rem;
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+            }
+            
+            .algorithm-card {
+                margin: 0.5rem;
+                padding: 1rem;
+            }
+            
+            .algorithms-section {
+                padding: 2rem 0;
+            }
+            
+            .tech-specs {
+                padding: 2rem 0;
+            }
+            
+            .cta-section {
+                padding: 2rem 0;
+            }
+            
+            .cta-section h2 {
+                font-size: 1.5rem;
+                margin-bottom: 1rem;
+            }
+            
+            .cta-section p {
+                font-size: 1rem !important;
+                margin: 1rem 0 !important;
+                padding: 0 1rem;
+            }
+            
+            .btn-primary {
+                padding: 0.8rem 1.5rem;
+                font-size: 0.9rem;
+                margin: 0.5rem 0.25rem !important;
+                display: block;
+                text-align: center;
+                max-width: 280px;
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .ia-hero h1 {
+                font-size: 1.8rem;
+                line-height: 1.2;
+            }
+            
+            .ia-hero p {
+                font-size: 0.9rem;
+                line-height: 1.4;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+                gap: 0.8rem;
+            }
+            
+            .feature-card,
+            .tech-item,
+            .algorithm-card {
+                margin: 0.25rem;
+                padding: 0.8rem;
+            }
+            
+            .chatbot-demo {
+                margin: 1rem 0.25rem;
+                padding: 0.8rem;
+            }
+            
+            .chat-message {
+                padding: 0.6rem;
+                font-size: 0.85rem;
+            }
+            
+            .btn-primary {
+                padding: 0.7rem 1.2rem;
+                font-size: 0.85rem;
+                margin: 0.3rem 0 !important;
+            }
+        }
+        
+        /* Mobile responsivo - telas muito pequenas */
+        @media (max-width: 320px) {
+            .container {
+                padding: 0 0.5rem;
+            }
+            
+            .ia-hero {
+                padding: 3rem 0.5rem;
+            }
+            
+            .ia-hero h1 {
+                font-size: 1.5rem;
+            }
+            
+            .feature-card,
+            .tech-item,
+            .stat-card,
+            .algorithm-card {
+                padding: 1rem;
+            }
+            
+            .chatbot-demo {
+                padding: 1rem;
+            }
+            
+            .demo-message {
+                padding: 0.5rem 0.8rem;
+                font-size: 0.85rem;
+            }
+            
+            .benefits-section {
+                padding: 2rem 0.5rem;
+            }
+            
+            .benefits-section h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="ia-hero">
+        <div class="container">
+            <h1>🤖 Inteligência Artificial Avançada</h1>
+            <p>Descubra como o Cozinha Pro utiliza algoritmos inteligentes e IA para revolucionar a gestão do seu restaurante com automação, previsões precisas e insights estratégicos.</p>
+        </div>
+    </section>
+
+    <!-- Chatbot Showcase -->
+    <section class="chatbot-showcase">
+        <div class="container">
+            <h2>💬 Assistente IA Conversacional</h2>
+            <p>Interaja naturalmente com seu sistema através do nosso chatbot inteligente</p>
+            
+            <div class="chatbot-demo">
+                <div class="chat-message">
+                    <strong>👤 Você:</strong> "Como estão as vendas hoje?"
+                </div>
+                <div class="chat-message">
+                    <strong>🤖 Assistente IA:</strong> "📈 Análise de Vendas - Hoje<br>
+                    💰 Total: R$ 2.450,00<br>
+                    📦 Pedidos: 28<br>
+                    🎯 Ticket Médio: R$ 87,50<br>
+                    📊 Crescimento: +15% vs ontem"
+                </div>
+                <div class="chat-message">
+                    <strong>👤 Você:</strong> "Verificar estoque baixo"
+                </div>
+                <div class="chat-message">
+                    <strong>🤖 Assistente IA:</strong> "📦 Encontrei 3 produtos com estoque baixo:<br>
+                    • Farinha de Trigo: 5 kg (mínimo: 10 kg)<br>
+                    • Açúcar Cristal: 2 kg (mínimo: 15 kg)<br>
+                    💡 Deseja que eu gere um pedido de compras?"
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="container">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">15+</span>
+                <span>Algoritmos de IA</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">9</span>
+                <span>Intenções do Chatbot</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">95%</span>
+                <span>Precisão nas Previsões</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">24/7</span>
+                <span>Monitoramento Inteligente</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Features -->
+    <section class="container">
+        <h2 style="text-align: center; margin-bottom: 3rem; color: #333;">🧠 Funcionalidades de Inteligência Artificial</h2>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="feature-icon">🤖</span>
+                <h3>Chatbot Inteligente</h3>
+                <p>Assistente IA conversacional que entende linguagem natural e executa ações complexas no sistema.</p>
+                <ul>
+                    <li>Detecção automática de intenções</li>
+                    <li>Integração com todos os módulos</li>
+                    <li>Respostas contextuais inteligentes</li>
+                    <li>Sugestões proativas</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card">
+                <span class="feature-icon">📈</span>
+                <h3>Previsão de Demanda</h3>
+                <p>Algoritmos de Machine Learning que preveem a demanda futura com base em padrões históricos.</p>
+                <ul>
+                    <li>Análise de sazonalidade</li>
+                    <li>Previsões por produto</li>
+                    <li>Otimização de estoque</li>
+                    <li>Redução de desperdício</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card">
+                <span class="feature-icon">🎯</span>
+                <h3>Analytics Avançado</h3>
+                <p>Sistema de análise inteligente que identifica padrões e gera insights estratégicos.</p>
+                <ul>
+                    <li>Análise de tendências</li>
+                    <li>Segmentação de clientes</li>
+                    <li>Otimização de preços</li>
+                    <li>Relatórios preditivos</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card">
+                <span class="feature-icon">💰</span>
+                <h3>Precificação Inteligente</h3>
+                <p>Algoritmos que calculam preços ótimos considerando custos, concorrência e demanda.</p>
+                <ul>
+                    <li>Análise de competitividade</li>
+                    <li>Otimização de margens</li>
+                    <li>Preços dinâmicos</li>
+                    <li>Maximização de lucro</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card">
+                <span class="feature-icon">🔍</span>
+                <h3>Detecção de Anomalias</h3>
+                <p>Sistema que identifica automaticamente padrões anômalos em vendas, estoque e operações.</p>
+                <ul>
+                    <li>Alertas em tempo real</li>
+                    <li>Detecção de fraudes</li>
+                    <li>Monitoramento de performance</li>
+                    <li>Prevenção de problemas</li>
+                </ul>
+            </div>
+            
+            <div class="feature-card">
+                <span class="feature-icon">📊</span>
+                <h3>Visualizações Inteligentes</h3>
+                <p>Dashboards adaptativos que se ajustam automaticamente aos dados mais relevantes.</p>
+                <ul>
+                    <li>Gráficos interativos</li>
+                    <li>Filtros inteligentes</li>
+                    <li>Insights automáticos</li>
+                    <li>Relatórios personalizados</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specifications -->
+    <section class="tech-specs">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 2rem; color: #333;">⚙️ Especificações Técnicas</h2>
+            
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <h4>🧮 Algoritmos de Machine Learning</h4>
+                    <ul>
+                        <li>Regressão Linear e Polinomial</li>
+                        <li>Redes Neurais Artificiais</li>
+                        <li>Algoritmos de Clustering</li>
+                        <li>Análise de Séries Temporais</li>
+                        <li>Processamento de Linguagem Natural</li>
+                    </ul>
+                </div>
+                
+                <div class="tech-item">
+                    <h4>📱 Tecnologias Utilizadas</h4>
+                    <ul>
+                        <li>React Native para interface móvel</li>
+                        <li>Firebase para dados em tempo real</li>
+                        <li>JavaScript ES6+ para lógica</li>
+                        <li>APIs RESTful para integrações</li>
+                        <li>Cloud Computing para processamento</li>
+                    </ul>
+                </div>
+                
+                <div class="tech-item">
+                    <h4>🔒 Segurança e Privacidade</h4>
+                    <ul>
+                        <li>Criptografia de dados sensíveis</li>
+                        <li>Autenticação multi-fator</li>
+                        <li>Backup automático seguro</li>
+                        <li>Conformidade com LGPD</li>
+                        <li>Auditoria de acessos</li>
+                    </ul>
+                </div>
+                
+                <div class="tech-item">
+                    <h4>⚡ Performance e Escalabilidade</h4>
+                    <ul>
+                        <li>Cache inteligente de dados</li>
+                        <li>Otimização de consultas</li>
+                        <li>Processamento assíncrono</li>
+                        <li>Arquitetura modular</li>
+                        <li>Monitoramento contínuo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Algorithms Section -->
+    <section class="algorithms-section container">
+        <h2 style="text-align: center; margin-bottom: 3rem; color: #333;">🔬 Algoritmos Implementados</h2>
+        
+        <div class="algorithm-card">
+            <h3>🎯 Algoritmo de Previsão de Demanda</h3>
+            <p><strong>Função:</strong> Prevê a demanda futura de produtos com base em dados históricos, sazonalidade e tendências.</p>
+            <p><strong>Técnica:</strong> Combinação de Regressão Linear, Análise de Séries Temporais e Redes Neurais.</p>
+            <p><strong>Precisão:</strong> 85-95% dependendo do produto e período.</p>
+        </div>
+        
+        <div class="algorithm-card">
+            <h3>💡 Sistema de Recomendação Inteligente</h3>
+            <p><strong>Função:</strong> Sugere produtos, receitas e ações baseadas no comportamento do usuário.</p>
+            <p><strong>Técnica:</strong> Filtragem colaborativa e análise de padrões de consumo.</p>
+            <p><strong>Benefício:</strong> Aumento de 20-30% nas vendas cruzadas.</p>
+        </div>
+        
+        <div class="algorithm-card">
+            <h3>📊 Otimização de Preços Dinâmica</h3>
+            <p><strong>Função:</strong> Calcula preços ótimos considerando custos, concorrência e elasticidade da demanda.</p>
+            <p><strong>Técnica:</strong> Algoritmos genéticos e otimização multi-objetivo.</p>
+            <p><strong>Resultado:</strong> Maximização de lucro e competitividade.</p>
+        </div>
+        
+        <div class="algorithm-card">
+            <h3>🔍 Detecção de Padrões Anômalos</h3>
+            <p><strong>Função:</strong> Identifica automaticamente comportamentos incomuns em vendas e operações.</p>
+            <p><strong>Técnica:</strong> Análise estatística e machine learning não supervisionado.</p>
+            <p><strong>Aplicação:</strong> Prevenção de fraudes e otimização operacional.</p>
+        </div>
+        
+        <div class="algorithm-card">
+            <h3>🧠 Processamento de Linguagem Natural (NLP)</h3>
+            <p><strong>Função:</strong> Permite interação natural com o sistema através do chatbot.</p>
+            <p><strong>Técnica:</strong> Análise semântica, detecção de intenções e geração de respostas.</p>
+            <p><strong>Capacidade:</strong> Compreende 9+ tipos de intenções diferentes.</p>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="container" style="padding: 4rem 0;">
+        <h2 style="text-align: center; margin-bottom: 3rem; color: #333;">🚀 Benefícios da IA no Seu Restaurante</h2>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="feature-icon">📈</span>
+                <h3>Aumento de Vendas</h3>
+                <p>Previsões precisas e recomendações inteligentes aumentam as vendas em até 25%.</p>
+            </div>
+            
+            <div class="feature-card">
+                <span class="feature-icon">💰</span>
+                <h3>Redução de Custos</h3>
+                <p>Otimização de estoque e prevenção de desperdícios reduzem custos em até 20%.</p>
+            </div>
+            
+            <div class="feature-card">
+                <span class="feature-icon">⏱️</span>
+                <h3>Economia de Tempo</h3>
+                <p>Automação de tarefas repetitivas economiza até 15 horas semanais de trabalho manual.</p>
+            </div>
+            
+            <div class="feature-card">
+                <span class="feature-icon">🎯</span>
+                <h3>Decisões Inteligentes</h3>
+                <p>Insights baseados em dados melhoram a qualidade das decisões estratégicas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Pronto para Revolucionar Seu Restaurante com IA?</h2>
+            <p style="font-size: 1.2rem; margin: 2rem 0;">Experimente gratuitamente todas as funcionalidades de inteligência artificial do Cozinha Pro.</p>
+            <a href="page-demo.html" class="btn-primary">🚀 Testar Gratuitamente</a>
+            <a href="page-download.html" class="btn-primary" style="margin-left: 1rem;">📱 Baixar Agora</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: #f8f9fa; padding: 2rem 0; text-align: center; color: #666;">
+        <div class="container">
+            <p>&copy; 2024 Cozinha Pro - Controle Inteligente. Todos os direitos reservados.</p>
+            <p>Desenvolvido com ❤️ e muita inteligência artificial para revolucionar a gestão de restaurantes.</p>
+        </div>
+    </footer>
+</body>
+</html>
